@@ -1,0 +1,96 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f5f5f5;
+}
+
+/* Navigation */
+header {
+  background: #222;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav ul {
+  list-style: none;
+  text-align: center;
+}
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul li a:hover { color: #ffcc00; }
+
+/* Sections */
+.section {
+  padding: 70px 20px;
+  min-height: 400px;
+}
+.container {
+  width: 1000px;
+  max-width: 90%;
+  margin: auto;
+}
+
+/* Different Background Colors */
+.home { background: #e6f7ff; text-align: center; }
+.about { background: #fff0f5; }
+.education { background: #fffbe6; }
+.skills { background: #f0fff0; }
+.projects { background: #f9e6ff; }
+.contact { background: #e6ffe6; }
+
+/* About Section */
+.about-text { float: left; width: 60%; }
+.about-img { float: right; width: 35%; text-align: center; }
+.about-img img {
+  max-width: 220px;
+  border-radius: 50%;
+  border: 4px solid #444;
+}
+.clearfix::after { content: ""; display: block; clear: both; }
+
+/* Skills Section */
+.skills-box {
+  float: left;
+  width: 45%;
+  margin: 0 2.5%;
+}
+.skills::after { content: ""; display: block; clear: both; }
+
+/* Projects */
+.project {
+  background: #fff;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-left: 5px solid #004466;
+  border-radius: 6px;
+}
+
+/* Contact */
+form { max-width: 400px; margin-top: 15px; }
+form input, form textarea, form button {
+  width: 100%; margin: 8px 0; padding: 10px;
+  border: 1px solid #ccc; border-radius: 6px;
+}
+form button {
+  background: #004466; color: #fff; cursor: pointer;
+}
+form button:hover { background: #006699; }
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
